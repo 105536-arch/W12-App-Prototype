@@ -4,7 +4,7 @@
 - **本週目標**：將先前製作的資料 Dashboard 延伸成應用程式原型，練習規劃 App 的功能與介面。
 - **執行畫面 / 圖表 / 網頁連結**：
   - GitHub：https://github.com/105536-arch/W12-App-Prototype
-  - （在此貼上程式執行畫面截圖）
+  - ![alt text](image.png)
 
 ## 2. 本週核心觀察與 Challenge
 - **我的數據觀察 / 測試結果**：
